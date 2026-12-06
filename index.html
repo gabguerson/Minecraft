@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez Minecraft : son créateur, son concept, ses modes de jeu et tout ce que l'on peut y faire.">
+  <title>Minecraft — un monde à inventer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #111711;
+      --surface: #1b251c;
+      --text: #f3f5ec;
+      --muted: #c3ccbd;
+      --green: #9bd66e;
+      --gold: #f2c56b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--green);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .hero {
+      min-height: 72vh;
+      display: grid;
+      align-items: center;
+      padding: 5rem max(1.5rem, calc((100% - 1100px) / 2));
+      background:
+        linear-gradient(90deg, rgb(13 20 14 / 94%), rgb(13 20 14 / 55%)),
+        linear-gradient(0deg, #111711 0%, transparent 35%),
+        repeating-linear-gradient(0deg, #34482d 0 42px, #405837 42px 84px);
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 650px;
+      margin: 0.5rem 0 1rem;
+      font-size: clamp(2.8rem, 8vw, 5.7rem);
+      line-height: 1.02;
+    }
+
+    .hero p {
+      max-width: 590px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.1rem;
+      border-radius: 6px;
+      background: var(--green);
+      color: #14200f;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    main {
+      width: min(1100px, calc(100% - 3rem));
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 3.5rem 0;
+      scroll-margin-top: 1rem;
+    }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
+
+    .section-intro {
+      max-width: 720px;
+      margin-top: 0;
+      color: var(--muted);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      padding: 1.35rem;
+      border: 1px solid #354337;
+      border-radius: 10px;
+      background: var(--surface);
+    }
+
+    .card h3 {
+      margin: 0 0 0.45rem;
+      color: var(--green);
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .creator {
+      padding: 1.5rem;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      background: var(--surface);
+    }
+
+    .creator p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 2rem 1.5rem;
+      border-top: 1px solid #354337;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">Explore · Construis · Imagine</span>
+      <h1>Minecraft, un monde à inventer</h1>
+      <p>
+        Un univers fait de blocs où tu peux partir à l’aventure, bâtir ce que tu imagines
+        et jouer à ta façon, seul ou avec d’autres.
+      </p>
+      <a class="button" href="#concept">Découvrir le jeu</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="createur">
+      <h2>Qui a créé Minecraft&nbsp;?</h2>
+      <div class="creator">
+        <p>
+          Minecraft a été créé par le développeur suédois <strong>Markus Persson</strong>,
+          aussi connu sous le nom de <strong>Notch</strong>. Le jeu est ensuite développé
+          et édité par Mojang Studios, aujourd’hui un studio de Xbox Game Studios.
+        </p>
+      </div>
+    </section>
+
+    <section id="concept">
+      <h2>Le concept</h2>
+      <p class="section-intro">
+        Minecraft est un jeu bac à sable en monde ouvert. Son monde composé de blocs
+        est généré de façon procédurale : chaque partie peut donc offrir des paysages,
+        des ressources et des découvertes différents. Il n’y a pas une seule manière
+        de jouer ni un objectif obligatoire pour tout le monde.
+      </p>
+    </section>
+
+    <section id="modes">
+      <h2>Les modes de jeu</h2>
+      <p class="section-intro">
+        Choisis une expérience qui correspond à ton envie du moment.
+      </p>
+      <div class="cards">
+        <article class="card">
+          <h3>Survie</h3>
+          <p>
+            Récolte des ressources, fabrique des outils, construis un abri et gère
+            ta santé et ta faim tout en explorant le monde.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Créatif</h3>
+          <p>
+            Construis librement avec les blocs disponibles, vole dans les airs
+            et laisse place à ton imagination, sans devoir survivre.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Aventure</h3>
+          <p>
+            Découvre des cartes conçues par d’autres joueurs et suis leurs règles,
+            leurs énigmes et leurs défis.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Spectateur</h3>
+          <p>
+            Parcours le monde et observe ses constructions sans modifier les blocs,
+            comme si tu visitais un musée virtuel.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Extrême</h3>
+          <p>
+            Un défi réservé à l’édition Java : joue en survie avec une difficulté
+            élevée et une seule vie. La partie se termine si ton personnage meurt.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="utilites">
+      <h2>À quoi sert Minecraft&nbsp;?</h2>
+      <p class="section-intro">
+        C’est à toi de donner un but à ta partie. Voici quelques-unes des possibilités
+        offertes par le jeu.
+      </p>
+      <div class="cards">
+        <article class="card">
+          <h3>Construire</h3>
+          <p>
+            Imagine des maisons, des villes, des châteaux ou des paysages entiers
+            à l’aide de blocs et de matériaux différents.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Explorer</h3>
+          <p>
+            Pars à la découverte de biomes, de villages, de grottes, de structures
+            et de dimensions mystérieuses.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Fabriquer et survivre</h3>
+          <p>
+            Récolte du bois, de la pierre et des minerais pour fabriquer des outils,
+            préparer de la nourriture et te protéger.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Inventer des mécanismes</h3>
+          <p>
+            Utilise la redstone, un matériau qui transmet des signaux, pour créer
+            des portes automatiques, des pièges ou des machines.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Jouer ensemble</h3>
+          <p>
+            Visite des mondes avec tes amis, participe à des mini-jeux ou construis
+            un projet en équipe.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Apprendre et créer</h3>
+          <p>
+            En construisant et en expérimentant, tu peux exercer ta créativité,
+            ta logique et ta façon de résoudre des problèmes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="wiki">
+      <h2>Envie d’en savoir plus&nbsp;?</h2>
+      <p class="section-intro">
+        Consulte le wiki pour trouver des informations détaillées sur les blocs,
+        les objets, les créatures et les mécaniques du jeu.
+      </p>
+      <a class="button" href="https://minecraft.wiki/" target="_blank" rel="noopener noreferrer">
+        Visiter le wiki Minecraft
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Minecraft est un jeu de Mojang Studios. Cette page est une présentation non officielle.</p>
+  </footer>
+</body>
+</html>
